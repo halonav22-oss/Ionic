@@ -1,0 +1,40 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-title>TaskMate</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="welcome-section">
+    <h2>¡Hola, Hugo! 👋</h2>
+    <p>Tienes <strong>3 tareas</strong> pendientes hoy.</p>
+  </div>
+
+  <ion-card class="ion-no-margin ion-margin-bottom">
+    <ion-card-header>
+      <ion-card-subtitle>MI PROGRESO</ion-card-subtitle>
+      <ion-card-title>Sprints del Proyecto</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p class="ion-margin-bottom">1 de 8 sprints completados (12.5%)</p>
+      <ion-progress-bar color="primary" value="0.125"></ion-progress-bar>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card class="ion-no-margin">
+    <ion-card-content>
+      <ion-grid>
+        <ion-row>
+          <ion-col class="ion-text-center">
+            <h2 style="font-weight: bold; color: var(--ion-color-primary);">3</h2>
+            <p>Pendientes</p>
+          </ion-col>
+          <ion-col class="ion-text-center">
+            <h2 style="font-weight: bold; color: var(--ion-color-success);">5</h2>
+            <p>Completadas</p>
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
